@@ -24,6 +24,7 @@
 Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
 
 
+
 **Database Configuration**
 
 Solder is set to use sqlite by default right out of the box. If you wish to use a different data store provider, modify the settings located in your `app/config/database.php` file.
