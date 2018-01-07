@@ -16,4 +16,4 @@ Run
 
 You'll probably get a few errors in the beginning, just run the command again but now without "--no-dev --no-interaction"
 
-We'll now continue to the configuration
+We'll now continue to the [Configuration](https://github.com/Jerlag01/TechnicSolder/wiki/Windows---Configuration)
