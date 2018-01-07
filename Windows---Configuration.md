@@ -13,9 +13,13 @@
 `app/config/app.php has` a few values that will need to be adjusted:
 
 `debug`: This enables the Laravel debugger for development purposes. Default is false
+
 `url`: This is the public facing URL of your Solder application and is used by the application when auto-building URLs in the API and throughout the application. Default is http://solder.app:8000
+
 `timezone`: Sets the timezone for PHP date and date-time functions. Default is EST
+
 `key`: Is used by Solder for encrypting passwords, etc. This is auto-generated on composer install.
+
 Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
 
 
