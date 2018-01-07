@@ -23,7 +23,11 @@
 
 Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
 
+[app.php example](https://pastebin.com/mRFANAqd)
 
+[database.php example](https://pastebin.com/yS815BxX)
+
+[solder.php example](https://pastebin.com/wkgrfR0Z)
 
 **Database Configuration**
 
@@ -40,5 +44,7 @@ Once your data store connection is setup and working, Solder has a built in migr
 `migrate::install` - sets up the initial migration table that keeps track of changes made to your data store structure. You will only execute this command once during initial data store setup.
 
 `migrate` - creates the tables and data based on what is defined in the migration table. As Solder updates and changes, you will use this command to pull in any changes made to Solder tables/data structure.
+
+[database.php example](https://pastebin.com/yS815BxX)
 
 Next step is the website creation itself: [IIS Setup](https://github.com/Jerlag01/TechnicSolder/wiki/Windows-IIS-Setup)
