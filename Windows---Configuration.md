@@ -1,4 +1,5 @@
 **Initial Configuration**
+
 `app/config/solder.php` has 3 values that need to be filled in:
 
 `repo_location`: This points to the location of your repo files either locally or remotely. If your Solder install is on the same box as your mod repository, you can fill in the absolute path to those files. This will greatly increase the speed in which md5's are calculated for your database. If your mod repository is hosted elsewhere, you can simply put the web accessible URL in for this value. Make sure to include a trailing slash in both cases.
