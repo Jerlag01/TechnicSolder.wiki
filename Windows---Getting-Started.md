@@ -1,6 +1,7 @@
 Before you begin with even trying to install Solder on your webserver read this slowly and carefull.
 
 Check if you have PHP 5.6 or higher installed and configured in your IIS manager (can be installed using the web platform installer from IIS).
+
 Next thing we need to do is installing git for windows: http://gitforwindows.org/
 Follow the install instructions and all should be fine.
 
