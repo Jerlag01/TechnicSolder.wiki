@@ -15,5 +15,5 @@ The program you previously had to install and execute following command:
 
 This will install Laravel on your windows machine.
 
-If that is all done then we can go to the next part Installation
+If that is all done then we can go to the next part [Installation](https://github.com/Jerlag01/TechnicSolder/wiki/Windows---Installation)
 
