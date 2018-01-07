@@ -26,6 +26,7 @@ Solder is set to use sqlite by default right out of the box. If you wish to use 
 Its very easy to switch between data stores. You can do so by changing the 'default' key to the key from the array under "Database Connections"
 
 [MySQL example](https://github.com/Jerlag01/TechnicSolder/wiki/MySQL-example)
+
 [SQLite exaple](https://github.com/Jerlag01/TechnicSolder/wiki/SQLite-example)
 
 Once your data store connection is setup and working, Solder has a built in migration tool that that creates all of the required tables and data required to get Solder up and running.
