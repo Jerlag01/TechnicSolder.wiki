@@ -18,7 +18,20 @@
 `key`: Is used by Solder for encrypting passwords, etc. This is auto-generated on composer install.
 Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
 
+
 **Database Configuration**
+
 Solder is set to use sqlite by default right out of the box. If you wish to use a different data store provider, modify the settings located in your `app/config/database.php` file.
 
 Its very easy to switch between data stores. You can do so by changing the 'default' key to the key from the array under "Database Connections"
+
+[MySQL example](https://github.com/Jerlag01/TechnicSolder/wiki/MySQL-example)
+[SQLite exaple](https://github.com/Jerlag01/TechnicSolder/wiki/SQLite-example)
+
+Once your data store connection is setup and working, Solder has a built in migration tool that that creates all of the required tables and data required to get Solder up and running.
+
+`migrate::install` - sets up the initial migration table that keeps track of changes made to your data store structure. You will only execute this command once during initial data store setup.
+
+`migrate` - creates the tables and data based on what is defined in the migration table. As Solder updates and changes, you will use this command to pull in any changes made to Solder tables/data structure.
+
+Next step is the website creation itself: [IIS Setup](https://github.com/Jerlag01/TechnicSolder/wiki/Windows-IIS-Setup)
