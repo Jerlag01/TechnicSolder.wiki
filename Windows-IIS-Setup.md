@@ -13,7 +13,7 @@ As host name you will have to fill in the same as the url during the configurati
 
 If that is done, the finish the setup, your website will start immediatly and should be browsable.
 
-**DON'T FOR GET TO PUT /index.php BEHIND YOUR SOLDER URL**
+**DON'T FORGET TO PUT /index.php BEHIND YOUR SOLDER URL**
 
 IIS doesn't like the rewrite that solder standards uses.
 I'm finding out how to use configurate it.
