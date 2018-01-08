@@ -8,7 +8,7 @@ Follow the install instructions and all should be fine.
 To almost end with the needed software we'll have to get composer using the installer:
 https://getcomposer.org/Composer-Setup.exe
 
-When is that all done, open git.
+When that is all done, open git.
 The program you previously had to install and execute following command:
 
 > composer global require "laravel/installer=~1.1"
