@@ -1,4 +1,4 @@
-This is the same if any other site that you ever created inside IIS.
+This is the same as any other site that you ever created inside IIS.
 
 Select "Create Website"
 
