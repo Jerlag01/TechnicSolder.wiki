@@ -11,9 +11,9 @@ a 403 error (No permission).
 
 As host name you will have to fill in the same as the url during the configuration.
 
-If that is done, the finish the setup, your website will start immediatly and should be browsable.
+If that is done, then finish the setup, your website will start immediatly and should be browsable.
 
 **DON'T FORGET TO PUT /index.php BEHIND YOUR SOLDER URL**
+(this can also be done using the url rewrite module from IIS by defining a rule that says to look at: http://yourdomainname.example/index.php
 
-IIS doesn't like the rewrite that solder standards uses.
-I'm finding out how to use configurate it.
+IIS doesn't like the rewrites that laravel uses.
